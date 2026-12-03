@@ -1,5 +1,5 @@
 nav{
-  padding:5px
+  padding: 10px;
 }
 nav a{
   color:rgb(219 149 88);
@@ -21,7 +21,7 @@ a{
 
 /* Challenge 9: Change the bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
 nav a:hover{
-  border-bottom:2px solid black;
+  border-bottom:2px solid rgb(151 168 122);
 }
 
 /* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
@@ -35,5 +35,12 @@ nav a:hover{
 .main{
   font-size: 24px;
   color:rgb(151 168 122);
+}
+
+div{
+  text-align: center;
+}
+#bottom div{
+  padding-top: 50pc;
 }
 
