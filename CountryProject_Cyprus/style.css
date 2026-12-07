@@ -1,9 +1,51 @@
-.container{
-  display: flex;
+/* The font for all elements is "Times New Roman" */
+*{
+  font-family:"Times New Roman";
 }
 
-#banner div{
-  flex: 1;
-  background-color: rgb(219 149 88);
+nav{
+  padding: 5px;
+  font-size: 25px;
 
 }
+
+nav a{
+  color:rgb(219 149 88);
+  margin:0 10px 0 10px;
+  display:inline-block;
+  width:20%;
+  text-align:center;
+}
+
+/* Remove the underline for all hyperlinks */
+a{
+  text-decoration: none;
+}
+
+/* The bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
+nav a:hover{
+  border-bottom:2px solid rgb(151 168 122);
+}
+
+/* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
+.banner{
+  background-color:rgb(219 149 88);
+  color:white;
+  text-align:center;
+  font-size: 30px;
+}
+
+/* Challenge 11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
+.main{
+  font-size: 25px;
+  color:rgb(151 168 122);
+  text-align: center;
+}
+
+/*write*/
+
+div p, .container div a{
+  width:80%;
+}
+
+
