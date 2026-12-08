@@ -2,6 +2,9 @@
 *{
   font-family:"Times New Roman";
 }
+body{
+  background-color: rgb(252, 249, 234);
+}
 
 nav{
   padding: 5px;
@@ -35,17 +38,24 @@ nav a:hover{
   font-size: 30px;
 }
 
-/* Challenge 11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
+/*  11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
 .main{
   font-size: 25px;
   color:rgb(151 168 122);
   text-align: center;
 }
-
-/*write*/
-
-div p, .container div a{
-  width:80%;
+.footer{
+  display:flex;
 }
+
+.footer div{
+  flex:1;
+}
+
+div a, #color{
+  color: rgb(219 149 88);
+
+}
+
 
 

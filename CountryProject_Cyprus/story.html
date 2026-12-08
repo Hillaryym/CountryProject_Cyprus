@@ -1,8 +1,5 @@
 <!DOCTYPE html>
-<!-- WD Lesson 2.6: 
-     How can we create a website?
-     How can we add CSS to a web page? -->
-
+<!-- Cyprus: -->
 <!-- Resources 
      https://slickplan.com/blog/types-of-website-structure 
      https://www.w3schools.com/css/css_website_layout.asp
@@ -14,25 +11,9 @@
     <title>WD Lesson 2.6 Practical</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
     <script src="script.js"></script>
-    <style>
-      /* Challenge 6: Using internal styling,  change the color of the web page.
-
-      /* Further challenges are located in style.css  */
-      
-      /* Challenge 12: Create the other pages in the sitemap using index.html as the template. 
-                       Modify the heading in the banner container appropriately to match the topic of the web page.
-                       Modify the image included to match the topic of the web page.
-                       Provide an appropriate paragraph to the main container to match the topic of the web page.
-
-      */
-      body{
-        background-color: rgb(252, 249, 234);
-      }
-      
-    </style>
   </head>
   <body>
-    <!-- Challenge 1: Create the navigation bar in support of the sitemap associated with the website. -->
+    <!-- The navigation bar in support of the sitemap associated with the website. -->
     <nav>
       <a href="index.html">Home</a>
       <a href="cul.html">Culture & People</a>
@@ -40,20 +21,30 @@
       <a href="story.html">History</a>
     </nav>
 
-    <!-- Challenge 2: Create a banner container with heading of "Web Development".  Give it a class of "banner".-->
+    <!-- A banner container with heading. A class of "banner".-->
     <div class="banner">
-      <h1>HTML</h1>
+      <h1>C Y P R U S</h1>
     </div>
 
     <div class="main">
-      <!-- Challenge 3: Add the image of webicons.png-->
-      <!-- Challenge 4: Using inline styling, resize the above image appropriately -->
-      <img src="html.png" style="height:300px">
+      <!-- Image of cyprus.jpg. Using inline styling, and resize -->
+      <div>
+        <img src="cyprus.jpg" style="height:600px" width="1200">
+    </div>
 
-      <!-- Challenge 5: Write a paragraph describing web development.  Discuss the purpose of HTML, CSS and JavaScript -->
-      <p>JavaScript is a programming language and core technology of the Web, alongside HTML and CSS.
-      </p>
-
+    <div class="footer">
+      <div>
+        <!-- About-->
+        <p id="color">Country Project - Period 6</p>
+      </div>
+      <div>
+        <!-- A paragraph telling the location of Cyprus-->
+        <p>Cyprus is an island country located in the Mediterranean Sea.</p>
+      </div>
+      <div>
+        <!-- A link showing the location of Cyprus in a new Tab. -->
+        <a href="https://maps.apple.com/place?auid=12963413421347846291&address=Cyprus&coordinate=35.130126%2C33.433356&name=Cyprus&lsp=7618" target="_black">See Location</a>
+      </div>
     </div>
 
   </body>
