@@ -44,12 +44,22 @@ nav a:hover{
   color:rgb(151 168 122);
   text-align: center;
 }
-.footer{
+.footer, .container{
   display:flex;
 }
 
-.footer div{
+.footer div, .card{
   flex:1;
+}
+.card{
+  margin:20px;
+  text-align: center;
+}
+.card img{
+  margin: 0px;
+  padding: 10px;
+  box-shadow: 5px 5px gray;
+  border-radius: 15px;
 }
 
 div a, #color{
