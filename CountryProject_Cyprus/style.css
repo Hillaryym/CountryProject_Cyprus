@@ -16,8 +16,8 @@ nav a{
   color:rgb(219 149 88);
   margin:0 10px 0 10px;
   display:inline-block;
-  width:20%;
-  text-align:center;
+  width: 20%;
+  text-align: center;
 }
 
 /* Remove the underline for all hyperlinks */
@@ -27,44 +27,45 @@ a{
 
 /* The bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
 nav a:hover{
-  border-bottom:2px solid rgb(151 168 122);
+  border-bottom: 2px solid rgb(151 168 122);
 }
 
 /* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
 .banner{
-  background-color:rgb(219 149 88);
-  color:white;
-  text-align:center;
+  background-color: rgb(219 149 88);
+  color: white;
+  text-align: center;
   font-size: 30px;
 }
 
 /*  11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
 .main{
   font-size: 25px;
-  color:rgb(151 168 122);
+  color: rgb(151 168 122);
   text-align: center;
 }
 .footer, .container{
-  display:flex;
+  display: flex;
 }
 
 .footer div, .card{
-  flex:1;
+  flex: 1;
   text-align: center;  
 }
+
 .card{
-  margin:20px;
+  margin: 20px;
   text-align: center;
 }
 .card img{
   margin: 0px;
-  padding: 10px;
-  box-shadow: 10px 10px 1pc rgb(151, 168, 122);
+  padding: 5px;
+  box-shadow: 10px 10px 10px rgb(151, 168, 122);
   border-radius: 15px;
 
 }
 .card h1, .card p{
-  color:rgb(151, 168, 122)
+  color: rgb(151, 168, 122)
 }
 
 .card p{
