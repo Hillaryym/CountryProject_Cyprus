@@ -13,7 +13,6 @@ body{
   color:white;
   background-color: rgb(219, 149, 88);
   font-size: 25px;
-=
 }
 
 /* Top navigation bar */
@@ -27,11 +26,13 @@ a{
   text-decoration: none;
   color: rgb(219 149 88);
 }
+p{
+  font-size: 20px;
+}
 
 /* Navigation bar links */
 .navbar a {
   padding: 20px 150px;
-
 }
 
 /* Change color on hover */
@@ -47,20 +48,26 @@ a{
 
 /* Sidebar/left column */
 .left {
-  flex: 30;
-  background-color: #f1f1f1;
+  flex: 30%;
+  background-color: rgb(196, 196, 196);
   padding: 20px;
 }
 
 /* Main column */
 .main {
-  flex: 70;
+  flex: 70%;
   background-color: white;
   padding: 20px;
 }
-
-/* Footer */
-footer {
-  padding: 20px;
+.left img, .main img{
   text-align: center;
+}
+/* Footer */
+.footer{
+  display:flex;
+}
+
+.footer a, .footer p{
+  padding: 20px 300px;
+
 }
