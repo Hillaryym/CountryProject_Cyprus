@@ -67,7 +67,8 @@ p{
   display:flex;
 }
 
-.footer a, .footer p{
+.footer a{
   padding: 20px 300px;
-  background-color: rgb(219, 149, 88)
+  justify-content: center;
+  text-align: center;
 }
