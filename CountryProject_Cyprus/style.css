@@ -1,73 +1,66 @@
-/* The font for all elements is "Times New Roman" */
 *{
-  font-family: "Times New Roman";
+  box-sizing: border-box;
+  font-family:"Times New Roman";
+
 }
+
 body{
   background-color: rgb(252, 249, 234);
 }
 
-nav{
-  padding: 5px;
+.banner{
+  text-align: center;
+  color:white;
+  background-color: rgb(219, 149, 88);
   font-size: 25px;
 =
 }
 
-nav a{
-  color:rgb(219 149 88);
-  margin:0 10px 0 10px;
-  display:inline-block;
-  width: 20%;
-  text-align: center;
+/* Top navigation bar */
+.navbar{
+  display: flex;
+  justify-content: center;
+  font-size: 25px;
 }
 
-/* Remove the underline for all hyperlinks */
 a{
   text-decoration: none;
+  color: rgb(219 149 88);
 }
 
-/* The bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
-nav a:hover{
+/* Navigation bar links */
+.navbar a {
+  padding: 20px 150px;
+
+}
+
+/* Change color on hover */
+.navbar a:hover {
   border-bottom: 2px solid rgb(151 168 122);
 }
 
-/* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
-.banner{
-  background-color: rgb(219 149 88);
-  color: white;
-  text-align: center;
-  font-size: 30px;
-}
-
-/*  11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
-.main{
-  font-size: 25px;
-  color: rgb(151 168 122);
-  text-align: center;
-}
-.footer, .container{
+/* Column container */
+.container {  
   display: flex;
+  flex-wrap: wrap;
 }
 
-.footer div, .card{
-  flex: 1;
-  text-align: center;  
+/* Sidebar/left column */
+.left {
+  flex: 30;
+  background-color: #f1f1f1;
+  padding: 20px;
 }
 
-.card{
-  margin: 20px;
+/* Main column */
+.main {
+  flex: 70;
+  background-color: white;
+  padding: 20px;
+}
+
+/* Footer */
+footer {
+  padding: 20px;
   text-align: center;
-}
-.card img{
-  margin: 0px;
-  padding: 5px;
-  box-shadow: 10px 10px 10px rgb(151, 168, 122);
-  border-radius: 15px;
-
-}
-.card h1, .card p{
-  color: rgb(151, 168, 122)
-}
-
-.card p{
-  font-size: 19px;
 }

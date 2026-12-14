@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <!-- Cyprus: -->
 <!-- Resources 
-     https://slickplan.com/blog/types-of-website-structure 
      https://www.w3schools.com/css/css_website_layout.asp
      https://www.w3schools.com/css/default.asp 
      https://www.w3schools.com/css/css_howto.asp
@@ -13,13 +12,37 @@
     <script src="script.js"></script>
   </head>
   <body>
+
+  <style>
+.card{
+  flex: 1;
+  text-align: center;
+  margin: 20px;
+  text-align: center;
+}
+
+.card img{
+  margin: 0px;
+  padding: 5px;
+  box-shadow: 10px 10px 10px rgb(151, 168, 122);
+  border-radius: 15px;
+
+}
+.card h1, .card p{
+  color: rgb(151, 168, 122)
+}
+
+.card p{
+  font-size: 20px;
+}
+</style>
     <!-- The navigation bar in support of the sitemap associated with the website. -->
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="cul.html">Culture & People</a>
-      <a href="gov.html">Government</a>
-      <a href="story.html">History</a>
-    </nav>
+  <div class="navbar">
+    <a href="index.html">Home</a>
+    <a href="cul.html">Culture & People</a>
+    <a href="gov.html">Government</a>
+    <a href="story.html">History</a>
+  </div>
 
     <!-- A banner container with heading. A class of "banner".-->
     <div class="banner">
@@ -29,36 +52,20 @@
     <div class="container">
       <!-- Image of cyprus.jpg. Using inline styling, and resize -->
       <div class="card">
-        <h2>Population</h2>
+        <h1>Population</h1>
         <img src="https://georank.org/assets/img/charts/population-density/cyprus/population-density-chart-cyprus.png" height="300">
         <p>Cyprus has about 1.2 million people. Mostly are Greek Cypriots and they speak Greek, Turkish, and English.</p> 
       </div>
       <div class="card">
-        <h2>Religion</h2>
+        <h1>Religion</h1>
         <img src="https://media.gettyimages.com/id/1212448733/photo/lebanese-priests-hold-a-sunday-mass-following-the-reopening-of-saint-george-orthodox-church.jpg?s=612x612&w=0&k=20&c=lUPVsjsBxb-vyDRs_KVaS3JVKWTpLOQ5g13uDPSeqWE=" height="300">
         <p>Is mostly Greek Orthodox with 78%. Muslim 18% and others.</p> 
       </div>
       <div class="card">
-        <h2>Food</h2>
-        <img src="">
+        <h1>Food</h1>
+        <img src="https://nomadparadise.com/wp-content/uploads/2020/06/cypriot_food_03.jpg" height="300">
         <p>Cypriot cuisine</p> 
       </div>  
     </div>
-
-    <div class="footer">
-      <div>
-        <!-- About-->
-        <p id="color">Country Project - Period 6</p>
-      </div>
-      <div>
-        <!-- A paragraph telling the location of Cyprus-->
-        <p>Cyprus is an island country located in the Mediterranean Sea.</p>
-      </div>
-      <div>
-        <!-- A link showing the location of Cyprus in a new Tab. -->
-        <a href="https://maps.apple.com/place?auid=12963413421347846291&address=Cyprus&coordinate=35.130126%2C33.433356&name=Cyprus&lsp=7618" target="_black">See Location</a>
-      </div>
-    </div>
-
   </body>
 </html>
