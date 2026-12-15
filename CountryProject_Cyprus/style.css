@@ -22,7 +22,7 @@ body{
   font-size: 25px;
 }
 
-a{
+.navbar a{
   text-decoration: none;
   color: rgb(219 149 88);
 }
@@ -41,7 +41,7 @@ p{
 }
 
 /* Column container */
-.container {  
+.container{  
   display: flex;
   flex-wrap: wrap;
 }
@@ -50,25 +50,14 @@ p{
 .left {
   flex: 30%;
   background-color: rgb(196, 196, 196);
-  padding: 20px;
+  text-align: center;
 }
 
 /* Main column */
 .main {
   flex: 70%;
   background-color: white;
-  padding: 20px;
-}
-.left img, .main img{
   text-align: center;
-}
-/* Footer */
-.footer{
-  display:flex;
 }
 
-.footer a{
-  padding: 20px 300px;
-  justify-content: center;
-  text-align: center;
-}
+/* Footer */
