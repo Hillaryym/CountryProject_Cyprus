@@ -1,13 +1,14 @@
+/*Font for all the text*/
 *{
   box-sizing: border-box;
   font-family:"Times New Roman";
 
 }
-
+/* Background Coolor */
 body{
   background-color: rgb(252, 249, 234);
 }
-
+/* Banner and Footer*/
 .banner{
   text-align: center;
   color:white;
@@ -21,21 +22,23 @@ body{
   justify-content: center;
 }
 
-a{
-  text-decoration: none;
+.navbar a{
   color: rgb(219 149 88);
   padding: 20px 150px;
-    font-size: 25px;
+  font-size: 25px;
+}
+
+/* Green line under text on hover */
+.navbar a:hover {
+  border-bottom: 2px solid rgb(151 168 122);
+}
+/* No underline below the links. */
+a{
+  text-decoration: none;
 }
 
 p{
   font-size: 20px;
-}
-
-
-/* Change color on hover */
-.navbar a:hover {
-  border-bottom: 2px solid rgb(151 168 122);
 }
 
 /* Column container */
@@ -56,6 +59,13 @@ p{
   flex: 70%;
   text-align: center;
 }
+
+/* Green rgb color for h2 and paragraphs. */
 h2, p{
   color: rgb(151, 168, 122)
+}
+
+/* Footer text color */
+.banner a{
+  color: white;
 }
