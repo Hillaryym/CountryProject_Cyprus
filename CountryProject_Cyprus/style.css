@@ -1,13 +1,12 @@
 /*Font for all the text*/
 *{
-  box-sizing: border-box;
-  font-family:"Times New Roman";
-
+font-family:"Times New Roman";
 }
 /* Background Coolor */
 body{
   background-color: rgb(252, 249, 234);
 }
+
 /* Banner and Footer*/
 .banner{
   text-align: center;
